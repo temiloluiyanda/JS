@@ -1,0 +1,1 @@
+console.log("we are about becoming Javascript wizard")
